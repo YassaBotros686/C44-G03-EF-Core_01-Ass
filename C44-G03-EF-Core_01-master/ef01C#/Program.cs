@@ -9,7 +9,7 @@ namespace ITI_CodeFirstApp
     [Table("Student")]
     public class Student
     {
-        [Key]
+        [Key]      
         public int ID { get; set; }
         public string FName { get; set; } = string.Empty;
         public string LName { get; set; } = string.Empty;
